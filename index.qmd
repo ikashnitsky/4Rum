@@ -24,6 +24,11 @@ A monthly R exchange meeting and discussion club at Statistics Denmark.
 4R/um meetings are held monthly. Below is the chronological record of sessions, speakers, topics, and shared materials.
 
 ::: {.meeting-card}
+### 2026-11-18 -- Emil Malta: Rebuilding <stat.gl> with Quarto
+[Emil Malta](https://emilmalta.github.io) will share experience of recreating the Greenland's statistics office's official website. The second part of the meeting will illustrate the creation of a Quarto website in a live-coding session, participants are invited to bring laptops for some hands-on experience. [site](https://stat.gl){.btn .btn-outline-primary .btn-sm target="_blank"}
+:::
+
+::: {.meeting-card}
 ### 2026-11-27 -- IKX: DSTutils & loomer
 Ilya Kashnitsky presents two new packages: **{DSTutils}**, an internal toolkit for streamlining local workflows, and [**{loomer}**](https://github.com/ikashnitsky/loomer), an outward-facing package for working with Lifelines (Danish demographic dataset and similar data structures). [slides](/slides/2611-slides-ilya.pdf){.btn .btn-outline-primary .btn-sm target="_blank"}
 :::

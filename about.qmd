@@ -11,7 +11,7 @@ description: "What 4R/um is, how the monthly R meetings at Statistics Denmark wo
 
 **4R/um** is the monthly R exchange meeting at **Statistics Denmark** (Danmarks Statistik / DST).
 
-The name plays with the four R's, the most prominent being **REPRODUCIBILITY**, fostering open collaboration, modern scientific publishing, and knowledge sharing around open source data science tools.
+The four R's are: Reproducibility, Rigor, Reuse, Relevance. The forum is fostering open collaboration, modern scientific publishing, and knowledge sharing around open source data science tools.
 
 ### Meeting Format & Logistics
 

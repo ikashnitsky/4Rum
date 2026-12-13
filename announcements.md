@@ -1,3 +1,7 @@
+## 2026-12-18 Emil Malta -- Quarto rebuild <stat.gl>
+
+At the next meeting, [Emil Malta](https://emilmalta.github.io) will share experience of recreating the Greenland's statistics office's official website. The second part of the meeting will illustrate the creation of a Quarto website in a live-coding session, participants are invited to bring laptops for some hands-on experience.
+
 ## 2026-11-27 IKX -- DSTutils & loomer
 
 At the next meeting I will show two new internal packages I've been developing. **{DSTutils}** joins our family of internal packages, aimed at streamlining local workflows. **{loomer}** is an **outward-facing** auxiliary package for working with Lifelines — both our Danish dataset and, in principle, this type of demographic data representation.  

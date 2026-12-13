@@ -11,7 +11,7 @@ library(rvest)
 library(httr)
 library(glue)
 
-timestamp <- "260925"
+timestamp <- "261213"
 
 
 # all people from DST -----------------------------------------------------
@@ -63,7 +63,7 @@ scrape_dst_office <- function(office_number) {
 
 
 # Scrape all offices from 01 to 23, 14, 19 and 20 do not exist
-dst_contacts <- map_dfr(c(1:13, 15:18, 21:23, 29), scrape_dst_office)
+dst_contacts <- map_dfr(c(1:13, 15:18, 21, 23, 29), scrape_dst_office)
 
 save(dst_contacts, file = "participants/dst-all-contacts.rda")
 # save a timestamped copy for archiving
@@ -362,6 +362,23 @@ idents_261023 <- c(
 )
 
 
+# 2026-11-27 IKX {loomer} ------------------------------------------------
+
+idents_261127 <- c(
+    "IKX",
+    "HFE",
+    "MNT",
+    "MZP",
+    "JAM",
+    "XN9",
+    "GAN",
+    "RW7",
+    "NIT",
+    "ROV",
+    "JCH"
+)
+
+
 # R course participants UPD 2026-04-17 ---------------------------------------------------
 
 idents_r_course <- c(
@@ -474,6 +491,7 @@ armen |>
 
 emails_exterenal <- c(
     # Presented at 4R/um
+    "thomasp85@gmail.com",
     "rasmus.baath@gmail.com",
     "dubrowg@gmail.com",
     "thomsenaksel@gmail.com",

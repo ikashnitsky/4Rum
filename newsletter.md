@@ -9,6 +9,16 @@ toc: true
 ![](img/4rum-banner-newsletter.png){.page-banner alt="4R/um Newsletter Banner"}
 :::
 
+# December 2026
+* For years, creation of population pyramids used to by a tricky business. Many packages attempted to streamline and simplify the process. Recently, [Matan Hakim](https://www.linkedin.com/in/matan-hakim-aa58a0114)'s {ggpyramid} offered probably the most systematic solution <https://matanhakim.com/posts/2026-12-02-ggpyramid-0-1-0>
+* In a surprising move, Posit announced a major partnership with SAS, updated the official SAS openvsx extension for a smooth work with Positron, and generally welcomed SAS into the family of data science languages flawlessly supported by Positron <https://posit-dev.github.io/positron-sas-extension>
+* Moving from SAS to R is a lasting challenge. In this transition, {sas2r} by [Songyue Chen](https://www.linkedin.com/in/songyue-chen-1b503331) offers clear rule based translation <https://github.com/songyue-chen/sas2r>
+* [Nicola Rennie](https://www.linkedin.com/in/nicola-rennie) explores the power of LLM in translating code between R and python. The experiment is limited to straightforward conversion between {ggplot2} and {plotnine}, the twin dataviz packages in both languages <https://nrennie.rbind.io/blog/plotnine-ggplot2-generative-ai>
+* Shiny apps are easy to create and exceptionally powerful in exploration. But what if you want to launch one on a different machine? Without all the setup R environment? {shinyelectron} by [James Balamuta](https://www.linkedin.com/in/jamesbalamuta) is designed to turn shiny apps into standalone desktop apps, running electron framework <https://r-pkg.thecoatlessprofessor.com/shinyelectron>
+* Looks like in the crowded space of reading data from Excel spreadsheets has a new powerful player -- {rcxl} (development led by [Vincent Shields](https://www.linkedin.com/in/vincent-shields-9549a412a)) brings the speed of C to the process <https://vlshields.github.io/rcxl>
+* [Luis D. Verde Arregoitia](https://www.linkedin.com/in/luis-d-verde-arregoitia-a20339209) (the author of [LLM tools for R](https://luisdva.github.io/llmsr-book/index.html)) wrote a detailed "thank you" blog post featuring those who are moving forward the R+AI frontier most <https://luisdva.github.io/rstats/influencers>
+* {target} is a old standard of reproducible analytical workflow. The skill {targerify} developed by [Athos Damiani](https://www.linkedin.com/in/athosdamiani) help updating old legacy projects to the best-practice standards <https://github.com/Athospd/targetfy>
+
 # November 2026
 * Yan Holtz published an amazing collection of simple dataviz improvements, one bit at a time <https://www.data-to-viz.com/caveats.html>. He also published a useful post with all the dataviz projects and resources that he put out in the world over the last decade <https://lnkd.in/p/eqC2Wr_m>
 * Positron added a much requested hierarchical objects explorer. Forget the pain of endless `extract2()` calls <https://lnkd.in/p/eJP-9iDb>
@@ -107,4 +117,3 @@ toc: true
 * <https://positron.posit.co/release-notes.html> -- after more than a year in Beta testing, Positron (a new VS Code based IDE from Posit, focused on data analysis in python and R) is now fully released
 * <https://www.linkedin.com/posts/jakub-sobolewski-r_rstats-rdevelopment-opensource-activity-7348682381156913154-8rv4> -- since some of us at DST are developing/maintaining own R packages, I wanted to share this post on the modern tools for code coverage and testing
 * <https://luisdva.github.io/llmsr-book> -- for anyone interested in learning how LLMs may be utilised in R, this constantly updated book is a gem
-
