@@ -20,7 +20,7 @@ idents_via_email_requests <- c(
   "EHE",
   "SDN",
   "RJD",
-  "ALU",
+  # "ALU", # asked to be removed 
   "ABN",
   "SKR",
   "GPM",
@@ -32,7 +32,8 @@ idents_via_email_requests <- c(
   "NIT",
   "GTA",
   "FMA",
-  "FER"
+  "FER",
+  "LAK"
 )
 
 # consultancy office 15kt ------------------------------------
@@ -378,7 +379,6 @@ idents_left <- c(
 
 # external participants for open meetings ---------------------------------
 
-emails_exterenal <- c(
   # Presented at 4R/um
   "thomasp85@gmail.com",
   "rasmus.baath@gmail.com",
