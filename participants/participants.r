@@ -8,7 +8,7 @@
 
 # timestamp for the archived copies
 # UPDATE THE DATE PART
-timestamp <- "261214"
+timestamp <- "261218"
 
 source("participants/prepare-session.r")
 source("participants/idents-emails.r")

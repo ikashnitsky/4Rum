@@ -25,7 +25,7 @@ A monthly R exchange meeting and discussion club at Statistics Denmark.
 
 ::: {.meeting-card}
 ### 2026-11-18 -- Emil Malta: Rebuilding <stat.gl> with Quarto
-[Emil Malta](https://emilmalta.github.io) will share experience of recreating the Greenland's statistics office's official website. The second part of the meeting will illustrate the creation of a Quarto website in a live-coding session, participants are invited to bring laptops for some hands-on experience. [site](https://stat.gl){.btn .btn-outline-primary .btn-sm target="_blank"}
+[Emil Malta](https://emilmalta.github.io) will share experience of recreating the Greenland's statistics office's official website. The second part of the meeting will illustrate the creation of a Quarto website in a live-coding session, participants are invited to bring laptops for some hands-on experience. [site](https://stat.gl){.btn .btn-outline-primary .btn-sm target="_blank"} [slides](/slides/2612-slides-emil.pdf){.btn .btn-outline-primary .btn-sm target="_blank"}
 :::
 
 ::: {.meeting-card}

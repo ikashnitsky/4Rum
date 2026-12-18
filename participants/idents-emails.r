@@ -20,7 +20,7 @@ idents_via_email_requests <- c(
   "EHE",
   "SDN",
   "RJD",
-  # "ALU", # asked to be removed 
+  # "ALU", # asked to be removed
   "ABN",
   "SKR",
   "GPM",
@@ -308,6 +308,28 @@ idents_261127 <- c(
 )
 
 
+# 2026-12-18 Emil Malta --------------------------------------------------
+
+idents_261218 <- c(
+  "IKX",
+  "LNJ",
+  "DCH",
+  "MZP",
+  "OWY",
+  "ETH",
+  "MNT",
+  "MIM",
+  "NIT",
+  "JAM",
+  "GAN",
+  "SDN",
+  "BUL",
+  "FMA",
+  "EHE",
+  "LMI"
+)
+
+
 # R course participants UPD 2026-04-17 ------------------------------------
 
 idents_r_course <- c(
@@ -368,17 +390,16 @@ idents_left <- c(
   "MBD",
   "HOH",
   "ATB",
-  "OWY",
   "SPN",
   "SUM",
   "MUT",
-  "SMU",
   "LHM"
 )
 
 
 # external participants for open meetings ---------------------------------
 
+idents_external <- c(
   # Presented at 4R/um
   "thomasp85@gmail.com",
   "rasmus.baath@gmail.com",
